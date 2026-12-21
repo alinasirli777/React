@@ -1,0 +1,85 @@
+.users-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.users-title {
+    margin: 0 0 24px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.users-loading {
+    text-align: center;
+    font-size: 1.1rem;
+    padding: 40px 0;
+}
+
+.users-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 20px;
+}
+
+.user-card {
+    background-color: #ffffff;
+    color: #1f2937;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.user-card h2 {
+    margin: 0 0 12px;
+    font-size: 1.25rem;
+    color: #111827;
+}
+
+.user-card p {
+    margin: 4px 0;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+}
+
+.user-section {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.user-section h3 {
+    margin: 0 0 6px;
+    font-size: 1rem;
+    color: #374151;
+}
+
+.user-geo {
+    margin-top: 8px;
+    padding: 8px 10px;
+    background-color: #f3f4f6;
+    border-radius: 8px;
+}
+
+.user-geo h4 {
+    margin: 0 0 4px;
+    font-size: 0.85rem;
+    color: #4b5563;
+}
+
+.user-geo p {
+    margin: 2px 0;
+    font-size: 0.85rem;
+}
